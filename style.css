@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+}
+
+.container {
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.todo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+     /* border: 2px solid black; */
+}
+.todo h1 {
+    font-size: 5rem;
+    font-weight: bold;
+}
+.froam-todo {
+    display: flex;
+    position: relative;
+}
+.froam-todo input {
+    padding: 8px 20px;
+    width: 100%;
+    border: none;
+    background: #f1f1f1;
+    border-radius: 50px;
+}
+.froam-todo button {
+    padding: 8px 20px;
+    position: absolute;
+    right: 0;
+    z-index: 1;
+    border: none;
+    background: rgb(21, 201, 21);
+    cursor: pointer;
+    font-weight: bolder;
+    border-radius: 50px;
+}
+.cont-list {
+    /* visibility: hidden; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    background: #f1f1f1;
+    border-radius: 50px;
+}
+.icon {
+    display: flex;
+    gap: 10px;
+}
